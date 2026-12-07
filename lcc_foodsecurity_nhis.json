@@ -1,0 +1,126 @@
+{
+    "description": "Food security and cognitive health",
+    "dataStructure": {
+        "rectangular": {
+            "on": "P"
+        }
+    },
+    "dataFormat": "stata",
+    "sampleMembers": {
+        "includeNonRespondents": false,
+        "includeHouseholdMembers": false
+    },
+    "samples": {
+        "ih2011": {
+
+        },
+        "ih2012": {
+
+        },
+        "ih2013": {
+
+        },
+        "ih2014": {
+
+        },
+        "ih2015": {
+
+        },
+        "ih2016": {
+
+        },
+        "ih2017": {
+
+        },
+        "ih2018": {
+
+        }
+    },
+    "variables": {
+        "YEAR": {
+            "preselected": true
+        },
+        "SERIAL": {
+            "preselected": true
+        },
+        "STRATA": {
+            "preselected": true
+        },
+        "PSU": {
+            "preselected": true
+        },
+        "NHISHID": {
+            "preselected": true
+        },
+        "HHWEIGHT": {
+            "preselected": true
+        },
+        "PERNUM": {
+            "preselected": true
+        },
+        "NHISPID": {
+            "preselected": true
+        },
+        "HHX": {
+            "preselected": true
+        },
+        "FMX": {
+            "preselected": true
+        },
+        "PX": {
+            "preselected": true
+        },
+        "PERWEIGHT": {
+            "preselected": true
+        },
+        "SAMPWEIGHT": {
+            "preselected": true
+        },
+        "FWEIGHT": {
+            "preselected": true
+        },
+        "SUPP1WT": {
+
+        },
+        "SUPP2WT": {
+
+        },
+        "ASTATFLG": {
+            "preselected": true
+        },
+        "CSTATFLG": {
+            "preselected": true
+        },
+        "AGE": {
+
+        },
+        "FSSTATDET": {
+
+        },
+        "LAMEMRY": {
+
+        },
+        "FREMEMYN": {
+
+        },
+        "LAMEMDIFOFT": {
+
+        },
+        "LAMEMDIFAMT": {
+
+        },
+        "LAMEMORCON": {
+
+        },
+        "LAMEMCONDIF": {
+
+        },
+        "DISCONP": {
+
+        }
+    },
+    "caseSelectWho": "individuals",
+    "collection": "nhis",
+    "version": 2
+}
+
